@@ -1,2 +1,2 @@
-# pulse-relases
-Official Pulse software releases
+# ProduAI-relases
+Official ProduAI software releases
